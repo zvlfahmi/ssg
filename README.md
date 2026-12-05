@@ -62,7 +62,7 @@ Image-Banner:
 { content here }
 ```
 
-- `Title` is the title of your post, this will show up in Tab Title and <h1>
+- `Title` is the title of your post, this will show up in Tab Title and `<h1>`
 - `Date` is the post creation date in month-day format
 - `Summary` is the post description, this is optional since this only shows up in social media embed
 - `Image-Banner` is also optional, this will show an image in social media embed.
