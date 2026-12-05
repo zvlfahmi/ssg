@@ -56,7 +56,7 @@ def processMarkdown(markdown_path: Path, template_path: Path, public_path: Path)
 
     with open(f'{template_path}/index.html', "r", encoding="utf-8") as file:
         index_result = file.read()
-        index_result = index_result.replace(f'## links ##', f'<ul>{links}</ul>')
+        index_result = index_result.replace('## links ##', f'<ul>{links}</ul>')
 
     with open(f'{public_path}/index.html', "w", encoding="utf-8") as file:
         file.write(index_result)
